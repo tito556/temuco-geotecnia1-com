@@ -1,0 +1,62 @@
+# Temuco
+
+> Geotechnical engineering company in Chile, providing professional services in soil mechanics, foundation engineering and site investigation.
+
+## Services
+- [Aislacion Sismica](https://temuco.geotecnia1.com/aislacion-sismica/)
+- [Amplificacion Sismica](https://temuco.geotecnia1.com/amplificacion-sismica/)
+- [Asentamiento Diferencial](https://temuco.geotecnia1.com/asentamiento-diferencial/)
+- [Asentamientos](https://temuco.geotecnia1.com/asentamientos/)
+- [Cbr Vial](https://temuco.geotecnia1.com/cbr-vial/)
+- [Cimentaciones](https://temuco.geotecnia1.com/cimentaciones/)
+- [Cimentaciones Sismicas](https://temuco.geotecnia1.com/cimentaciones-sismicas/)
+- [Cimentaciones Superficiales](https://temuco.geotecnia1.com/cimentaciones-superficiales/)
+- [Clasificacion Suelos](https://temuco.geotecnia1.com/clasificacion-suelos/)
+- [Columnas Grava](https://temuco.geotecnia1.com/columnas-grava/)
+- [Compresion Simple](https://temuco.geotecnia1.com/compresion-simple/)
+- [Consolidacion](https://temuco.geotecnia1.com/consolidacion/)
+- [Corte Directo](https://temuco.geotecnia1.com/corte-directo/)
+- [Deep Soil Mixing](https://temuco.geotecnia1.com/deep-soil-mixing/)
+- [Densidad Cono Arena](https://temuco.geotecnia1.com/densidad-cono-arena/)
+- [Drenes Verticales](https://temuco.geotecnia1.com/drenes-verticales/)
+- [Ensayo Cpt](https://temuco.geotecnia1.com/ensayo-cpt/)
+- [Ensayo Proctor](https://temuco.geotecnia1.com/ensayo-proctor/)
+- [Ensayo Spt](https://temuco.geotecnia1.com/ensayo-spt/)
+- [Ensayo Triaxial](https://temuco.geotecnia1.com/ensayo-triaxial/)
+- [Ensayos In Situ](https://temuco.geotecnia1.com/ensayos-in-situ/)
+- [Erosion Suelos](https://temuco.geotecnia1.com/erosion-suelos/)
+- [Estabilidad Taludes](https://temuco.geotecnia1.com/estabilidad-taludes/)
+- [Estabilizacion Carreteras](https://temuco.geotecnia1.com/estabilizacion-carreteras/)
+- [Estudio Mecanica Suelos](https://temuco.geotecnia1.com/estudio-mecanica-suelos/)
+- [Excavaciones Subterraneas](https://temuco.geotecnia1.com/excavaciones-subterraneas/)
+- [Exploracion](https://temuco.geotecnia1.com/exploracion/)
+- [Factor Seguridad](https://temuco.geotecnia1.com/factor-seguridad/)
+- [Falla Taludes](https://temuco.geotecnia1.com/falla-taludes/)
+- [Geofisica](https://temuco.geotecnia1.com/geofisica/)
+- [Georradar Gpr](https://temuco.geotecnia1.com/georradar-gpr/)
+- [Geotecnia Vial](https://temuco.geotecnia1.com/geotecnia-vial/)
+- [Geotextiles](https://temuco.geotecnia1.com/geotextiles/)
+- [Granulometria](https://temuco.geotecnia1.com/granulometria/)
+- [Jet Grouting](https://temuco.geotecnia1.com/jet-grouting/)
+- [Laboratorio](https://temuco.geotecnia1.com/laboratorio/)
+- [Licuefaccion](https://temuco.geotecnia1.com/licuefaccion/)
+- [Losa De Cimentacion](https://temuco.geotecnia1.com/losa-de-cimentacion/)
+- [Masw Vs30](https://temuco.geotecnia1.com/masw-vs30/)
+- [Mejoramiento](https://temuco.geotecnia1.com/mejoramiento/)
+- [Micropilotes](https://temuco.geotecnia1.com/micropilotes/)
+- [Microtremores Hvsr](https://temuco.geotecnia1.com/microtremores-hvsr/)
+- [Microzonificacion Sismica](https://temuco.geotecnia1.com/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://temuco.geotecnia1.com/monitoreo-excavaciones/)
+- [Muestreo Inalterado](https://temuco.geotecnia1.com/muestreo-inalterado/)
+- [Muros Contencion](https://temuco.geotecnia1.com/muros-contencion/)
+- [Pavimento Flexible](https://temuco.geotecnia1.com/pavimento-flexible/)
+- [Pavimento Rigido](https://temuco.geotecnia1.com/pavimento-rigido/)
+- [Pilotes](https://temuco.geotecnia1.com/pilotes/)
+- [Pilotes Friccion Punta](https://temuco.geotecnia1.com/pilotes-friccion-punta/)
+
+## Contact
+- Website: https://temuco.geotecnia1.com/
+
+## About
+This page provides information about geotechnical engineering services available in Chile.
+The company complies with local and international standards including ASTM, ISO and country-specific norms.
